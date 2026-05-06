@@ -1,0 +1,6 @@
+com/mycompany/tiendainventario/model/Producto.class
+com/mycompany/tiendainventario/controller/GestorProducto.class
+com/mycompany/tiendainventario/controller/Data.class
+com/mycompany/tiendainventario/controller/Validaciones.class
+com/mycompany/tiendainventario/TiendaInventario.class
+com/mycompany/tiendainventario/vista/Menus.class
